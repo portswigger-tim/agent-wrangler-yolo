@@ -5,6 +5,6 @@
   "description": "The release-please CLI yolo_release_pr runs, pinned by this lockfile and installed on first use with npm ci --ignore-scripts.",
   "license": "MIT",
   "dependencies": {
-    "release-please": "17.11.2"
+    "release-please": "17.12.0"
   }
 }
